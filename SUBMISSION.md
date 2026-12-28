@@ -1,11 +1,11 @@
 # Hack-mas submission packet — Second Shift
 
-Demo link is filled in (deployed 2026-12-28, verified live that evening). Fill in the public repo link, then submit via the form on
+Demo and public repo links are filled in (deployed and published 2026-12-28, verified live that evening). Submit via the form on
 https://fly.io/hackmas/ and post the social text with a short demo.
 
 ## Form fields
 
-**Code link:** [public repo URL]
+**Code link:** https://github.com/kavirostudio-create/second-shift
 
 **Demo link:** https://second-shift-captq.sprites.app
 
@@ -29,7 +29,7 @@ and its ledger refuses to reinvest more than it has earned.
 > approval. Its ledger won't let it spend money it hasn't earned.
 >
 > Demo: https://second-shift-captq.sprites.app
-> Code: [public repo URL]
+> Code: https://github.com/kavirostudio-create/second-shift
 >
 > Built for Hack-mas with AI tools, as the rules allow. 🎄
 
