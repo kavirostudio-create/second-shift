@@ -1,0 +1,84 @@
+{
+ "comment": "Real open opportunities found by the agent's research on 2026-12-28. Win probabilities and hours are the agent's estimates, labelled as estimates in the UI. Verify rules and deadlines at the source before submitting.",
+ "opportunities": [
+  {
+   "agent_hours": 14,
+   "deadline": "2027-01-01",
+   "human_minutes": 30,
+   "id": "fly-hackmas-2026",
+   "notes": "This very project. AI tools explicitly allowed. Prizes $2,500 / $1,500 / $1,000 plus partner prizes.",
+   "payer": "Fly.io",
+   "prize_usd": 2500,
+   "source": "research",
+   "title": "Fly.io Hack-mas: personal agent on a Sprite",
+   "url": "https://fly.io/hackmas/",
+   "win_probability": 0.045
+  },
+  {
+   "agent_hours": 4,
+   "deadline": "2026-12-31",
+   "human_minutes": 60,
+   "id": "superteam-ai-in-action",
+   "notes": "Skipped 2026-12-28: listing is regional, open only to people in Ukraine; the human is in Estonia. Agent does not bypass regional rules.",
+   "payer": "Superteam",
+   "prize_usd": 250,
+   "source": "research",
+   "title": "Superteam Earn: AI in Action",
+   "url": "https://earn.superteam.fun/",
+   "win_probability": 0.15,
+   "status": "skipped"
+  },
+  {
+   "agent_hours": 7,
+   "deadline": "2027-01-06",
+   "human_minutes": 20,
+   "id": "bytex-dorahacks",
+   "notes": "$1,500 USDT pool split into 65 small places. Re-verify the source page before working.",
+   "payer": "Bytex via DoraHacks",
+   "prize_usd": 50,
+   "source": "research",
+   "title": "Bytex trading-engine hackathon (many small prizes)",
+   "url": "https://dorahacks.io/",
+   "win_probability": 0.4
+  },
+  {
+   "agent_hours": 18,
+   "deadline": "2027-01-17",
+   "human_minutes": 30,
+   "id": "visionpsy-tether",
+   "notes": "Open model runs locally. Submission window 11-17 Jan 2027.",
+   "payer": "Tether / QVAC via DoraHacks",
+   "prize_usd": 1250,
+   "source": "research",
+   "title": "VisionPsy hackathon: build agents that see",
+   "url": "https://dorahacks.io/",
+   "win_probability": 0.07
+  },
+  {
+   "agent_hours": 22,
+   "deadline": "2027-01-25",
+   "human_minutes": 45,
+   "id": "twilio-voice-ai",
+   "notes": "Huge field (8,880 registered). Big prize, tiny chance: EV math says deprioritise.",
+   "payer": "Twilio via Devpost",
+   "prize_usd": 7500,
+   "source": "research",
+   "title": "Twilio Voice AI hackathon",
+   "url": "https://twilio.devpost.com/",
+   "win_probability": 0.01
+  },
+  {
+   "agent_hours": 9,
+   "deadline": "2027-02-28",
+   "human_minutes": 15,
+   "id": "tailcall-bounty",
+   "notes": "Escrow not proven. Do the fix locally first, claim only with human approval.",
+   "payer": "Algora",
+   "prize_usd": 50,
+   "source": "research",
+   "title": "Open-source bounty: dependency upgrade (rust-grpc)",
+   "url": "https://github.com/tailcallhq/rust-grpc/issues/44",
+   "win_probability": 0.27
+  }
+ ]
+}
